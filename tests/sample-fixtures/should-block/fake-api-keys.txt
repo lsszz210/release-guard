@@ -1,0 +1,8 @@
+# FAKE SYNTHETIC FIXTURE - invented for Release Guard self-tests.
+# Every value below is fake and cannot authenticate to any service.
+# None of these is a real credential. Do not replace them with a real key.
+
+OPENAI_API_KEY=sk-TEST-0000-FAKE-0000
+STRIPE_SECRET_KEY=sk_live_FAKE0000-0000-0000
+GITHUB_TOKEN=ghp_FAKE00000000TEST0000
+SLACK_BOT_TOKEN=xoxb-FAKE-0000-0000

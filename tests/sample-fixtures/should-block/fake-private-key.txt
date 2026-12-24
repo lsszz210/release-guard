@@ -1,0 +1,6 @@
+# FAKE SYNTHETIC FIXTURE - the body below decodes to a fake sentence, not a real key.
+# Do not put a real private key in a tracked file.
+
+-----BEGIN FAKE PRIVATE KEY-----
+RkFLRS1LRVktTk9ULUEtUkVBTC1QUklWQVRFLUtFWQ==
+-----END FAKE PRIVATE KEY-----

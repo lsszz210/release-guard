@@ -1,0 +1,23 @@
+{
+  "name": "human-api-lab",
+  "owner": {
+    "name": "Human API Lab"
+  },
+  "description": "Official plugins from Human API Lab. Release Guard is a local pre-release gate for secrets and Korean personal data.",
+  "plugins": [
+    {
+      "name": "release-guard",
+      "source": "./",
+      "displayName": "Release Guard",
+      "description": "Local pre-release gate that finds secrets and Korean personal data, masks values, and writes a PASS, HOLD, or BLOCK report.",
+      "category": "security",
+      "tags": [
+        "security",
+        "secret-scanning",
+        "korean-pii",
+        "pre-commit"
+      ],
+      "defaultEnabled": true
+    }
+  ]
+}

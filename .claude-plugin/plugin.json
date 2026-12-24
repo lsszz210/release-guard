@@ -1,0 +1,29 @@
+{
+  "name": "release-guard",
+  "displayName": "Release Guard",
+  "version": "1.0.0",
+  "description": "Local pre-release gate that finds secrets and Korean personal data in staged files or a folder, masks every value, and writes a PASS, HOLD, or BLOCK report.",
+  "author": {
+    "name": "Human API Lab"
+  },
+  "homepage": "https://github.com/lsszz210/release-guard",
+  "repository": "https://github.com/lsszz210/release-guard",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "secret-scanning",
+    "korean-pii",
+    "privacy",
+    "pre-commit",
+    "release-gate"
+  ],
+  "defaultEnabled": true,
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://github.com/lsszz210/release-guard/blob/main/PRIVACY.md",
+  "documentationUrl": "https://github.com/lsszz210/release-guard#readme",
+  "supportUrl": "https://github.com/lsszz210/release-guard/issues",
+  "metadata": {
+    "publisher": "Human API Lab",
+    "author": "Sangseon Lee"
+  }
+}

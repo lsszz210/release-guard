@@ -1,0 +1,4 @@
+# FAKE SYNTHETIC FIXTURE - invented for testing. Not a real person's number.
+# The date maps to 1900-01-01 (century digit 1) and the trailing digits are a placeholder sequence.
+
+주민등록번호: 000101-1234567

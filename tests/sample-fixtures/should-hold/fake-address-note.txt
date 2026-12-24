@@ -1,0 +1,4 @@
+# FAKE SYNTHETIC FIXTURE - invented for Release Guard self-tests.
+# The road name does not exist; the building and unit numbers are placeholders.
+
+배송지 주소: 부산광역시 해운대구 릴리즈가드로 47길 23, 101동 202호
