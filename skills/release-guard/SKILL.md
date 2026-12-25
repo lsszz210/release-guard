@@ -2,7 +2,7 @@
 name: release-guard
 description: Local pre-release exposure gate. Scans staged git changes or a chosen folder for API keys, tokens, private keys, .env values, high-entropy secrets, and Korean personal data (resident registration number, mobile number, email, bank account, business registration number, address, card number). Writes a masked Release Guard Report.md with a PASS, HOLD, or BLOCK verdict. Use before commits, pushes, publishing, or sharing files. Reads local files only and never sends data anywhere.
 argument-hint: "[--path <dir>] [--rules all|secrets|korean-pii] [--staged]"
-allowed-tools: Read, Grep, Glob, LS, Bash(git diff:*), Bash(git status:*), Bash(git ls-files:*), Bash(git show:*), Bash(git rev-parse:*), Write
+allowed-tools: Read, Grep, Glob, LS
 ---
 
 # Release Guard

@@ -1,7 +1,7 @@
 ---
 description: Run the Release Guard local pre-release gate on staged files, a folder, or one rule set.
 argument-hint: "[--path <dir>] [--rules all|secrets|korean-pii] [--staged]"
-allowed-tools: Read, Grep, Glob, LS, Bash(git diff:*), Bash(git status:*), Bash(git ls-files:*), Bash(git show:*), Bash(git rev-parse:*), Write
+allowed-tools: Read, Grep, Glob, LS
 ---
 
 # /release-check
