@@ -1,7 +1,7 @@
 ---
 name: release-auditor
 description: Read-only pre-release auditor. Reviews named files or a diff for exposed credentials and Korean personal data, masks every value, and returns a severity table with a PASS, HOLD, or BLOCK recommendation. Use for a second-pass review after /release-check or before publishing a repository.
-tools: Read, Grep, Glob, LS
+tools: [Read, Grep, Glob, LS]
 color: red
 ---
 
